@@ -2,6 +2,8 @@
 build/
 sdkconfig.old
 dependencies.lock
+managed_components/
+*.lock
 
 # Python
 __pycache__/
